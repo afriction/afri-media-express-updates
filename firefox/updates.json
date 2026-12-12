@@ -11,6 +11,16 @@
               "strict_min_version": "140.0"
             }
           }
+        },
+        {
+          "version": "0.1.3",
+          "update_link": "https://github.com/afriction/afri-media-express-updates/releases/download/firefox-v0.1.3/afri-media-express-firefox.xpi",
+          "update_hash": "sha256:8aa55a5fab1bcc5c47ca8223b90e54dd5f10c99aac604788e805856203d36d42",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
         }
       ]
     }
